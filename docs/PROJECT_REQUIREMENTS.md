@@ -35,7 +35,7 @@ Status: implemented. API + dashboard + trained models + tests + Docker.
 | F19 | Distinguish model probabilities, heuristic scores and business thresholds | Done | component metadata in `risk_scores.components` |
 | F20 | Eight-page professional dashboard, all metrics computed | Done | `frontend/` |
 | F21 | Modular FastAPI backend with validation, schemas, error handling, logging | Done | `backend/` |
-| F22 | Unit, API, data-validation, model-inference and integration tests | Done | `tests/` (46 passing) |
+| F22 | Unit, API, data-validation, model-inference and integration tests | Done | `tests/` (50 passing) |
 | F23 | Runs from a clean environment without LLM credentials | Done | default provider `none` |
 | F24 | Docker + Docker Compose with PostgreSQL | Done | `Dockerfile`, `docker-compose.yml` |
 | F25 | Professional documentation set | Done | README + `docs/` |

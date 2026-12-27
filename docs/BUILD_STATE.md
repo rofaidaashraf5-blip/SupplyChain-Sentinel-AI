@@ -36,7 +36,7 @@ Internal progress tracker for the incremental build. Updated at each phase bound
 
 ## Status at the end of the build run (27 Dec 2026, 22:10 EET)
 
-Done: modules 1-6, risk engine, API, 8-page dashboard, 46 passing tests, Docker, requirements,
+Done: modules 1-6, risk engine, API, 8-page dashboard, 50 passing tests, Docker, requirements,
 .env.example, scripts, Makefile, README and the five docs (MODEL_EVALUATION.md is generated from
 models/reports/*.json). Charts verified visually by rendering the dashboard figures to PNG.
 

@@ -114,7 +114,7 @@ bash scripts/04_build_serving_layer.sh  # risk scores, alerts, RAG index, genera
 
 uvicorn backend.main:app --port 8000    # API + docs at /docs
 streamlit run frontend/app.py           # dashboard at :8501
-pytest tests -q                         # 46 tests
+pytest tests -q                         # 50 tests
 ```
 
 Or `make install data train serve` / `make dashboard` / `make test`.
@@ -159,7 +159,7 @@ With `LLM_PROVIDER=none` (the default) no key and no network call are needed.
 ## Testing
 
 ```bash
-pytest tests -q      # 46 tests: features, risk engine, optimiser, RAG/assistant guard,
+pytest tests -q      # 50 tests: features, risk engine, optimiser, RAG/assistant guard,
                      # data integrity, model inference, API contract
 ```
 
