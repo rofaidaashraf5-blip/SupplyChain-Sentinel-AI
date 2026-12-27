@@ -18,3 +18,8 @@ notebooks/.ipynb_checkpoints/
 # large candidate pipelines are regenerable; the deployed artifacts are committed
 models/shipment_delay_random_forest.joblib
 models/supplier_risk_random_forest.joblib
+
+# internal training partials
+models/reports/_*.json
+
+# the committed database archive is data/supplychain.db.gz; the expanded file is not tracked

@@ -60,3 +60,34 @@ root, which uses the local Chrome through puppeteer-core).
 | Assistant says "No supplier risk scores are available" | risk layer not built | `python -m src.risk.build_risk_scores` |
 | `no such table` | `DATABASE_URL` points elsewhere | check `.env`; SQLite path resolves against the project root |
 | Allocation `infeasible` | demand exceeds eligible capacity | the response reports `capacity_gap`; add suppliers or lower demand |
+
+## Deploying the dashboard to Streamlit Community Cloud
+
+The repository is self-sufficient: the SQLite database ships gzipped (`data/supplychain.db.gz`), the
+model artifacts and reports are committed, and `frontend/bootstrap.py` expands the database and rebuilds
+the retrieval index on first start. No shell step is needed.
+
+Settings to use when creating the app:
+
+| Field | Value |
+|---|---|
+| Repository | `rofaidaashraf5-blip/SupplyChain-Sentinel-AI` |
+| Branch | `main` |
+| Main file path | `frontend/app.py` |
+| Python version | 3.11 (pinned in `runtime.txt`) |
+| Secrets | none required |
+
+Optional secrets, only if you want the LLM-polished assistant instead of the deterministic template:
+
+```toml
+LLM_PROVIDER = "openai"
+LLM_MODEL = "gpt-4o-mini"
+OPENAI_API_KEY = "sk-..."
+```
+
+Notes:
+
+- First start takes a few seconds longer while the database is expanded from the archive.
+- The community runtime is ephemeral: anything the app writes (for example refreshed caches) is lost on
+  restart, and the app simply rebuilds what it needs.
+- The FastAPI service is not part of this deployment; run it separately (Docker or `make serve`).

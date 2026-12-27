@@ -14,6 +14,11 @@ if str(ROOT) not in sys.path:
 import streamlit as st
 
 from frontend import theme
+from frontend.bootstrap import ensure_runtime
+
+# first-run setup: expand the committed database, rebuild the retrieval index if needed
+ensure_runtime()
+
 from frontend.views import (
     anomalies, assistant_page, decisions, executive, inventory, models_page, shipments, suppliers,
 )

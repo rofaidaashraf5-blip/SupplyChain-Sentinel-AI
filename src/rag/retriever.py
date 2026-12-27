@@ -54,10 +54,17 @@ class RAGIndex:
 
     @classmethod
     def load(cls, name: str = "rag_index") -> "RAGIndex":
-        blob = joblib.load(settings.models_dir / f"{name}.joblib")
-        idx = cls(blob["docs"])
-        idx.vectorizer, idx.matrix = blob["vectorizer"], blob["matrix"]
-        return idx
+        try:
+            blob = joblib.load(settings.models_dir / f"{name}.joblib")
+            idx = cls(blob["docs"])
+            idx.vectorizer, idx.matrix = blob["vectorizer"], blob["matrix"]
+            return idx
+        except Exception as exc:  # unpickling across scikit-learn versions can fail
+            corpus = settings.models_dir / "rag_corpus.json"
+            if not corpus.exists():
+                raise
+            log.warning("rebuilding retrieval index from corpus (%s)", exc)
+            return cls().build(json.loads(corpus.read_text()))
 
 
 def main() -> dict:

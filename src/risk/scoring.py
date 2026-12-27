@@ -83,12 +83,22 @@ def inventory_risk_table() -> pd.DataFrame:
 
 
 def shipment_risk_table(days: int = 365) -> pd.DataFrame:
-    """Score recent shipments with the deployed delay model (cached per process)."""
+    """Score recent shipments with the deployed delay model.
+
+    If the model artifact cannot be loaded in this environment (for example a scikit-learn
+    version mismatch on a hosting platform), the committed precomputed scores are used instead so
+    the dashboard still renders real, previously computed values.
+    """
     from src.data.db import read_sql
     from src.features.shipment_features import make_features
     from src.models.common import load_artifact
 
-    bundle = load_artifact("shipment_delay")
+    cached = settings.models_dir / "shipment_recent_scored.csv"
+    try:
+        bundle = load_artifact("shipment_delay")
+    except Exception as exc:
+        log.warning("delay model unavailable (%s) - using committed scores", exc)
+        return pd.read_csv(cached) if cached.exists() else pd.DataFrame()
     since = (pd.Timestamp("2018-01-31") - pd.Timedelta(days=days)).date().isoformat()
     df = read_sql(f"""
         SELECT s.shipment_id, s.product_card_id, s.category, s.market, s.shipping_mode, s.region,
@@ -102,6 +112,10 @@ def shipment_risk_table(days: int = 365) -> pd.DataFrame:
     X = make_features(df, bundle["priors"])
     df["delay_probability"] = bundle["model"].predict_proba(X)[:, 1]
     df["predicted_late"] = (df["delay_probability"] >= bundle["operating_threshold"]).astype(int)
+    try:  # keep the committed fallback fresh; harmless if the filesystem is read-only
+        df.to_csv(cached, index=False)
+    except Exception:
+        pass
     return df
 
 
