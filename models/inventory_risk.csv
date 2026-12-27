@@ -1,0 +1,41 @@
+product_card_id,name,category,on_hand,in_transit,lead_time_days,forecast_lead_time_demand,stockout_probability,coverage_weeks,recommended_reorder_units,coverage_below_lead_time,unit_cost
+191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,338,0,7,244.5,0.0027,1.38,151,0,61.99
+365,Perfect Fitness Perfect Rip Deck,Cleats,597,2042,7,481.8,0.0,1.24,0,0,37.19
+502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,2673,0,14,892.0,0.0,5.99,0,0,31.0
+1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,1039,811,14,719.5,0.0,2.89,0,0,30.99
+627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,564,1762,21,673.5,0.0,2.51,0,1,24.79
+403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,177,470,7,154.5,0.0,1.15,0,0,80.59
+1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,290,364,21,384.0,0.0,2.27,114,1,247.99
+1073,Pelican Sunstream 100 Kayak,Water Sports,210,0,7,111.8,0.0,1.88,14,0,123.99
+957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,1274,0,28,382.0,0.0,13.34,0,0,185.99
+977,ENO Atlas Hammock Straps,Hunting & Shooting,80,0,21,0.0,0.0,99.0,0,0,18.59
+116,Nike Men's Comfort 2 Slide,Tennis & Racquet,48,0,21,0.0,0.0,99.0,0,0,27.89
+565,adidas Youth Germany Black/Red Away Match Soc,Girls' Apparel,30,0,14,0.0,0.0,99.0,0,0,43.4
+885,Team Golf St. Louis Cardinals Putter Grip,Accessories,94,0,28,0.0,0.0,99.0,0,0,15.49
+728,LIJA Women's Eyelet Sleeveless Golf Polo,Golf Shoes,38,0,14,0.0,0.0,99.0,0,0,40.3
+804,Glove It Women's Imperial Golf Glove,Golf Balls,69,0,28,0.0,0.0,99.0,0,0,12.39
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,Baseball & Softball,17,0,7,0.0,0.0,99.0,0,0,37.19
+926,Glove It Imperial Golf Towel,Trade-In,57,0,21,0.0,0.0,99.0,0,0,9.91
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,Trade-In,41,0,21,0.0,0.0,99.0,0,0,13.63
+642,Columbia Men's PFG Anchor Tough T-Shirt,Shop By Sport,62,0,21,0.0,0.0,99.0,0,0,18.6
+835,Bridgestone e6 Straight Distance NFL Carolina,Electronics,98,0,28,0.0,0.0,99.0,0,0,19.83
+276,Under Armour Women's Ignite Slide,Electronics,62,0,28,0.0,0.0,99.0,0,0,19.83
+906,Team Golf Tennessee Volunteers Putter Grip,Accessories,78,0,28,0.0,0.0,99.0,0,0,15.49
+823,Titleist Pro V1x High Numbers Personalized Go,Electronics,63,0,28,0.0,0.0,99.0,0,0,32.23
+564,Nike Men's Deutschland Weltmeister Winners Bl,Girls' Apparel,46,0,14,0.0,0.0,99.0,0,0,18.6
+172,Nike Women's Tempo Shorts,Cardio Equipment,17,0,7,0.0,0.0,99.0,0,0,18.6
+828,Bridgestone e6 Straight Distance NFL San Dieg,Electronics,60,0,28,0.0,0.0,99.0,0,0,19.83
+905,Team Golf Texas Longhorns Putter Grip,Accessories,95,0,28,0.0,0.0,99.0,0,0,15.49
+797,Hirzl Women's Soffft Flex Golf Glove,Golf Balls,48,0,28,0.0,0.0,99.0,0,0,11.15
+775,Clicgear 8.0 Shoe Brush,Golf Gloves,26,0,14,0.0,0.0,99.0,0,0,6.19
+793,Hirzl Women's Hybrid Golf Glove,Golf Balls,77,0,28,0.0,0.0,99.0,0,0,9.29
+703,Top Flite Women's 2014 XL Hybrid,Golf Apparel,61,0,28,0.0,0.0,99.0,0,0,12.39
+893,Team Golf Pittsburgh Steelers Putter Grip,Accessories,60,0,28,0.0,0.0,99.0,0,0,15.49
+924,Glove It Urban Brick Golf Towel,Trade-In,43,0,21,0.0,0.0,99.0,0,0,9.91
+135,Nike Dri-FIT Crew Sock 6 Pack,Hockey,35,0,14,0.0,0.0,99.0,0,0,13.64
+572,TYR Boys' Team Digi Jammer,Girls' Apparel,46,0,14,0.0,0.0,99.0,0,0,24.79
+886,Team Golf San Francisco Giants Putter Grip,Accessories,64,0,28,0.0,0.0,99.0,0,0,15.49
+771,Clicgear Rovic Cooler Bag,Golf Gloves,28,0,14,0.0,0.0,99.0,0,0,24.79
+792,Hirzl Men's Hybrid Golf Glove,Golf Balls,74,0,28,0.0,0.0,99.0,0,0,9.29
+818,Titleist Pro V1x Golf Balls,Electronics,65,0,28,0.0,0.0,99.0,0,0,29.75
+567,adidas Men's Germany Black Crest Away Tee,Girls' Apparel,36,0,14,0.0,0.0,99.0,0,0,15.5

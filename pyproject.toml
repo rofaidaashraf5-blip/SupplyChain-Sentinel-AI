@@ -1,0 +1,17 @@
+[project]
+name = "supplychain-sentinel-ai"
+version = "1.0.0"
+description = "AI-powered supply chain risk intelligence platform"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::UserWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

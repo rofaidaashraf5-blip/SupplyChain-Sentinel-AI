@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "suppliers": 60,
+  "supplier_months": 2160,
+  "inventory_snapshots": 3120,
+  "disruption_rate": 0.1866,
+  "disruption_rate_by_tier": {
+    "1": 0.0615,
+    "2": 0.2288,
+    "3": 0.4242
+  },
+  "months": [
+    "2015-02-01",
+    "2018-01-01"
+  ],
+  "inventory_window": [
+    "2016-10-03",
+    "2017-09-25"
+  ],
+  "label_definition": "disruption_next_month: a supplier disruption (line stop, missed delivery window, quality hold or force-majeure event) occurring in month t+1"
+}

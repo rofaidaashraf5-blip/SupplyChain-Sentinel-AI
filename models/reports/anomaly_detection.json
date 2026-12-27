@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-27T19:42:09.137508+00:00",
+  "task": "anomaly_detection",
+  "data_source": "DataCo shipment records (real); evaluation scenario injected synthetically",
+  "data_is_synthetic": false,
+  "features": [
+    "unit_price",
+    "quantity",
+    "sales",
+    "profit",
+    "discount_rate",
+    "days_scheduled",
+    "days_real",
+    "delay_days",
+    "price_per_unit",
+    "margin"
+  ],
+  "train_rows": 155998,
+  "test_rows": 24521,
+  "train_period_end": "2017-06-30",
+  "controlled_evaluation": {
+    "isolation_forest": {
+      "injected": 490,
+      "k": 490,
+      "precision_at_k": 0.0367,
+      "recall_at_k": 0.0367,
+      "random_baseline_precision": 0.02
+    },
+    "local_outlier_factor": {
+      "injected": 490,
+      "k": 490,
+      "precision_at_k": 0.1408,
+      "recall_at_k": 0.1408,
+      "random_baseline_precision": 0.02
+    },
+    "robust_zscore": {
+      "injected": 490,
+      "k": 490,
+      "precision_at_k": 0.2694,
+      "recall_at_k": 0.2694,
+      "random_baseline_precision": 0.02
+    }
+  },
+  "real_data_flags": {
+    "records_for_review": 300,
+    "share_with_two_or_more_deviating_features": 0.4654,
+    "rule": "record flagged when at least 2 features exceed |robust z| >= 3.5",
+    "top_reason_features": {
+      "unit price": 259,
+      "cost per unit": 243,
+      "promised transit days": 151,
+      "order profit": 111,
+      "order value": 80
+    }
+  },
+  "notes": [
+    "No ground-truth anomaly labels exist, so quality is measured on a controlled injected scenario.",
+    "Flags are 'records for review'; nothing here is labelled fraud.",
+    "Each flag carries the top 3 deviating features with robust z-scores as an explanation.",
+    "days_real/delay_days are used because detection runs retrospectively over completed shipments."
+  ]
+}

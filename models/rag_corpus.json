@@ -1,0 +1,974 @@
+[
+  {
+    "id": "policy/risk-thresholds",
+    "type": "policy",
+    "ref": {
+      "table": "policy",
+      "key": "policy/risk-thresholds"
+    },
+    "text": "Risk thresholds and escalation policy. The combined risk index is a weighted heuristic over three model outputs: supplier disruption probability (40%), shipment delay probability (35%) and inventory stockout probability (25%). It is an index, not a probability. Categories: below 0.20 low, 0.20-0.35 medium, 0.35-0.55 high, 0.55 and above critical. High and critical entities raise alerts. Critical suppliers require a sourcing review within 5 business days; high suppliers within 15 business days."
+  },
+  {
+    "id": "policy/sourcing",
+    "type": "policy",
+    "ref": {
+      "table": "policy",
+      "key": "policy/sourcing"
+    },
+    "text": "Sourcing and allocation policy. No single supplier may take more than 65% of an order. If a supplier is used it receives at least 10% of the order. Suppliers with a defect rate above 10% or a disruption probability above 0.85 are excluded from allocation. Alternative suppliers are compared on reliability, quality, lead time, purchasing cost and capacity, under four scenarios: lowest cost, lowest risk, fastest delivery and balanced."
+  },
+  {
+    "id": "policy/anomaly",
+    "type": "policy",
+    "ref": {
+      "table": "policy",
+      "key": "policy/anomaly"
+    },
+    "text": "Anomaly review policy. Anomaly flags are records for review, never accusations. Each flag lists the deviating features and their robust z-scores. A reviewer confirms or dismisses the flag; confirmed cases are recorded as process issues, not fraud, unless an investigation establishes otherwise."
+  },
+  {
+    "id": "overview/network",
+    "type": "kpi",
+    "ref": {
+      "table": "shipments",
+      "key": "aggregate"
+    },
+    "text": "Network overview as of the latest refresh: 180519 shipment records across 65752 orders and 118 products; 98977 late (54.8%). Supplier risk mix: high 1, low 35, medium 24. Alerts open: high 6, medium 13."
+  },
+  {
+    "id": "supplier/SUP-001",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-001"
+    },
+    "text": "Supplier SUP-001 Apex Components supplies Cleats from India (South Asia), tier 3, capacity 7169 units per month, promised lead time 28 days, cost index 0.84 (1.00 = market average), 20.0 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 42.5%, defect rate 2.85%, average lead time 33.4 days (std 3.7), fill rate 32.7%, capacity utilisation 12%, 1 disruption events. Predicted disruption probability next month 0.85; combined risk index 0.34 (medium); components supplier 0.85, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-002",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-002"
+    },
+    "text": "Supplier SUP-002 Meridian Components supplies Women's Apparel from Malaysia (Southeast Asia), tier 1, capacity 4548 units per month, promised lead time 18 days, cost index 1.06 (1.00 = market average), 14.5 years active, certifications: ISO9001;ISO14001. Latest month 2018-01-01: on-time rate 84.2%, defect rate 0.34%, average lead time 18.3 days (std 2.2), fill rate 75.7%, capacity utilisation 35%, 0 disruption events. Predicted disruption probability next month 0.26; combined risk index 0.10 (low); components supplier 0.26, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-003",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-003"
+    },
+    "text": "Supplier SUP-003 Northwind Components supplies Indoor/Outdoor Games from Malaysia (Southeast Asia), tier 1, capacity 7603 units per month, promised lead time 28 days, cost index 0.98 (1.00 = market average), 6.1 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 83.2%, defect rate 2.17%, average lead time 28.7 days (std 1.7), fill rate 82.0%, capacity utilisation 19%, 1 disruption events. Predicted disruption probability next month 0.29; combined risk index 0.11 (low); components supplier 0.29, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-004",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-004"
+    },
+    "text": "Supplier SUP-004 Vertex Components supplies Cardio Equipment from Italy (Europe), tier 1, capacity 1254 units per month, promised lead time 28 days, cost index 1.07 (1.00 = market average), 4.6 years active, certifications: ISO9001;ISO14001. Latest month 2018-01-01: on-time rate 90.4%, defect rate 1.73%, average lead time 29.1 days (std 2.2), fill rate 83.1%, capacity utilisation 60%, 0 disruption events. Predicted disruption probability next month 0.25; combined risk index 0.10 (low); components supplier 0.25, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-005",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-005"
+    },
+    "text": "Supplier SUP-005 Atlas Components supplies Shop By Sport from Turkey (Middle East), tier 2, capacity 2737 units per month, promised lead time 35 days, cost index 1.03 (1.00 = market average), 8.3 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 76.5%, defect rate 1.76%, average lead time 38.8 days (std 1.7), fill rate 73.8%, capacity utilisation 18%, 2 disruption events. Predicted disruption probability next month 0.61; combined risk index 0.24 (medium); components supplier 0.61, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-006",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-006"
+    },
+    "text": "Supplier SUP-006 Orion Components supplies Men's Footwear from United States (North America), tier 2, capacity 2031 units per month, promised lead time 14 days, cost index 0.82 (1.00 = market average), 12.3 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 86.1%, defect rate 1.16%, average lead time 14.9 days (std 1.8), fill rate 83.3%, capacity utilisation 76%, 0 disruption events. Predicted disruption probability next month 0.36; combined risk index 0.14 (low); components supplier 0.36, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-007",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-007"
+    },
+    "text": "Supplier SUP-007 Kestrel Components supplies Fishing from China (East Asia), tier 2, capacity 2032 units per month, promised lead time 21 days, cost index 0.96 (1.00 = market average), 14.5 years active, certifications: none. Latest month 2018-01-01: on-time rate 65.3%, defect rate 1.21%, average lead time 22.8 days (std 1.8), fill rate 58.6%, capacity utilisation 29%, 0 disruption events. Predicted disruption probability next month 0.73; combined risk index 0.29 (medium); components supplier 0.73, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-008",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-008"
+    },
+    "text": "Supplier SUP-008 Blue Harbor Components supplies Water Sports from Poland (Europe), tier 3, capacity 3361 units per month, promised lead time 10 days, cost index 0.85 (1.00 = market average), 2.9 years active, certifications: ISO9001;ISO14001. Latest month 2018-01-01: on-time rate 60.9%, defect rate 2.14%, average lead time 11.6 days (std 3.1), fill rate 58.9%, capacity utilisation 27%, 2 disruption events. Predicted disruption probability next month 0.73; combined risk index 0.29 (medium); components supplier 0.73, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-009",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-009"
+    },
+    "text": "Supplier SUP-009 Ironline Components supplies Camping & Hiking from Morocco (Middle East), tier 2, capacity 3278 units per month, promised lead time 18 days, cost index 0.96 (1.00 = market average), 5.4 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 73.7%, defect rate 2.06%, average lead time 18.4 days (std 1.6), fill rate 69.2%, capacity utilisation 39%, 0 disruption events. Predicted disruption probability next month 0.45; combined risk index 0.18 (low); components supplier 0.45, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-010",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-010"
+    },
+    "text": "Supplier SUP-010 Sunfield Components supplies Electronics from India (South Asia), tier 2, capacity 1629 units per month, promised lead time 18 days, cost index 1.06 (1.00 = market average), 12.0 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 59.9%, defect rate 1.55%, average lead time 18.7 days (std 2.4), fill rate 60.6%, capacity utilisation 31%, 0 disruption events. Predicted disruption probability next month 0.52; combined risk index 0.21 (medium); components supplier 0.52, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-011",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-011"
+    },
+    "text": "Supplier SUP-011 Delta Components supplies Cleats from Vietnam (Southeast Asia), tier 1, capacity 3342 units per month, promised lead time 18 days, cost index 0.88 (1.00 = market average), 17.9 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 82.8%, defect rate 1.29%, average lead time 18.2 days (std 1.1), fill rate 80.0%, capacity utilisation 21%, 0 disruption events. Predicted disruption probability next month 0.32; combined risk index 0.13 (low); components supplier 0.32, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-012",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-012"
+    },
+    "text": "Supplier SUP-012 Nova Components supplies Women's Apparel from Poland (Europe), tier 1, capacity 8750 units per month, promised lead time 18 days, cost index 0.89 (1.00 = market average), 12.2 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 92.2%, defect rate 1.57%, average lead time 18.6 days (std 2.0), fill rate 84.1%, capacity utilisation 20%, 0 disruption events. Predicted disruption probability next month 0.13; combined risk index 0.05 (low); components supplier 0.13, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-013",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-013"
+    },
+    "text": "Supplier SUP-013 Cedar Components supplies Indoor/Outdoor Games from Brazil (South America), tier 1, capacity 3378 units per month, promised lead time 21 days, cost index 0.94 (1.00 = market average), 16.2 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 88.8%, defect rate 0.05%, average lead time 21.6 days (std 0.2), fill rate 85.4%, capacity utilisation 28%, 0 disruption events. Predicted disruption probability next month 0.04; combined risk index 0.02 (low); components supplier 0.04, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-014",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-014"
+    },
+    "text": "Supplier SUP-014 Granite Components supplies Cardio Equipment from India (South Asia), tier 3, capacity 6163 units per month, promised lead time 21 days, cost index 1.10 (1.00 = market average), 3.9 years active, certifications: ISO9001. Latest month 2018-01-01: on-time rate 68.1%, defect rate 2.28%, average lead time 23.4 days (std 3.1), fill rate 60.1%, capacity utilisation 35%, 0 disruption events. Predicted disruption probability next month 0.57; combined risk index 0.23 (medium); components supplier 0.57, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-015",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-015"
+    },
+    "text": "Supplier SUP-015 Falcon Components supplies Shop By Sport from Poland (Europe), tier 1, capacity 2281 units per month, promised lead time 10 days, cost index 0.97 (1.00 = market average), 12.8 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 85.2%, defect rate 0.84%, average lead time 10.1 days (std 1.5), fill rate 83.4%, capacity utilisation 51%, 1 disruption events. Predicted disruption probability next month 0.16; combined risk index 0.06 (low); components supplier 0.16, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-016",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-016"
+    },
+    "text": "Supplier SUP-016 Silverline Components supplies Men's Footwear from China (East Asia), tier 1, capacity 1570 units per month, promised lead time 28 days, cost index 0.75 (1.00 = market average), 9.3 years active, certifications: ISO9001;ISO14001. Latest month 2018-01-01: on-time rate 98.6%, defect rate 1.79%, average lead time 30.8 days (std 1.9), fill rate 90.0%, capacity utilisation 49%, 0 disruption events. Predicted disruption probability next month 0.28; combined risk index 0.11 (low); components supplier 0.28, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-017",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-017"
+    },
+    "text": "Supplier SUP-017 Prime Components supplies Fishing from Malaysia (Southeast Asia), tier 2, capacity 4455 units per month, promised lead time 14 days, cost index 0.88 (1.00 = market average), 17.3 years active, certifications: ISO9001. Latest month 2018-01-01: on-time rate 70.7%, defect rate 1.52%, average lead time 14.9 days (std 2.7), fill rate 71.2%, capacity utilisation 24%, 1 disruption events. Predicted disruption probability next month 0.66; combined risk index 0.27 (medium); components supplier 0.66, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-018",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-018"
+    },
+    "text": "Supplier SUP-018 Horizon Components supplies Water Sports from Brazil (South America), tier 1, capacity 6788 units per month, promised lead time 10 days, cost index 0.88 (1.00 = market average), 10.2 years active, certifications: none. Latest month 2018-01-01: on-time rate 84.0%, defect rate 0.80%, average lead time 9.9 days (std 1.8), fill rate 78.6%, capacity utilisation 8%, 0 disruption events. Predicted disruption probability next month 0.16; combined risk index 0.06 (low); components supplier 0.16, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-019",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-019"
+    },
+    "text": "Supplier SUP-019 Tessera Components supplies Camping & Hiking from Italy (Europe), tier 3, capacity 7446 units per month, promised lead time 35 days, cost index 0.99 (1.00 = market average), 5.4 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 49.9%, defect rate 2.40%, average lead time 39.9 days (std 2.9), fill rate 46.4%, capacity utilisation 12%, 0 disruption events. Predicted disruption probability next month 0.65; combined risk index 0.26 (medium); components supplier 0.65, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-020",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-020"
+    },
+    "text": "Supplier SUP-020 Cobalt Components supplies Electronics from Turkey (Middle East), tier 3, capacity 4424 units per month, promised lead time 10 days, cost index 0.99 (1.00 = market average), 8.9 years active, certifications: none. Latest month 2018-01-01: on-time rate 37.6%, defect rate 3.79%, average lead time 11.3 days (std 3.2), fill rate 31.6%, capacity utilisation 12%, 4 disruption events. Predicted disruption probability next month 0.97; combined risk index 0.39 (high); components supplier 0.97, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-021",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-021"
+    },
+    "text": "Supplier SUP-021 Apex Logistics supplies Cleats from Germany (Europe), tier 2, capacity 6259 units per month, promised lead time 35 days, cost index 0.85 (1.00 = market average), 4.4 years active, certifications: ISO9001;ISO14001. Latest month 2018-01-01: on-time rate 68.9%, defect rate 3.00%, average lead time 40.4 days (std 2.3), fill rate 62.9%, capacity utilisation 20%, 1 disruption events. Predicted disruption probability next month 0.41; combined risk index 0.16 (low); components supplier 0.41, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-022",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-022"
+    },
+    "text": "Supplier SUP-022 Meridian Logistics supplies Women's Apparel from Malaysia (Southeast Asia), tier 1, capacity 2141 units per month, promised lead time 14 days, cost index 1.08 (1.00 = market average), 13.3 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 79.3%, defect rate 0.89%, average lead time 15.2 days (std 1.3), fill rate 75.8%, capacity utilisation 57%, 1 disruption events. Predicted disruption probability next month 0.26; combined risk index 0.10 (low); components supplier 0.26, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-023",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-023"
+    },
+    "text": "Supplier SUP-023 Northwind Logistics supplies Indoor/Outdoor Games from Morocco (Middle East), tier 2, capacity 1012 units per month, promised lead time 35 days, cost index 0.99 (1.00 = market average), 15.2 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 68.3%, defect rate 2.21%, average lead time 37.2 days (std 2.5), fill rate 62.1%, capacity utilisation 108%, 1 disruption events. Predicted disruption probability next month 0.62; combined risk index 0.25 (medium); components supplier 0.62, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-024",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-024"
+    },
+    "text": "Supplier SUP-024 Vertex Logistics supplies Cardio Equipment from Malaysia (Southeast Asia), tier 1, capacity 7413 units per month, promised lead time 10 days, cost index 1.06 (1.00 = market average), 8.6 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 86.2%, defect rate 1.09%, average lead time 10.1 days (std 2.0), fill rate 78.4%, capacity utilisation 28%, 0 disruption events. Predicted disruption probability next month 0.26; combined risk index 0.10 (low); components supplier 0.26, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-025",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-025"
+    },
+    "text": "Supplier SUP-025 Atlas Logistics supplies Shop By Sport from Egypt (Middle East), tier 1, capacity 6269 units per month, promised lead time 10 days, cost index 1.03 (1.00 = market average), 4.0 years active, certifications: none. Latest month 2018-01-01: on-time rate 91.0%, defect rate 1.05%, average lead time 12.3 days (std 1.3), fill rate 86.3%, capacity utilisation 19%, 0 disruption events. Predicted disruption probability next month 0.16; combined risk index 0.06 (low); components supplier 0.16, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-026",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-026"
+    },
+    "text": "Supplier SUP-026 Orion Logistics supplies Men's Footwear from Brazil (South America), tier 1, capacity 4294 units per month, promised lead time 21 days, cost index 0.82 (1.00 = market average), 1.9 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 95.2%, defect rate 0.05%, average lead time 22.7 days (std 1.6), fill rate 96.0%, capacity utilisation 34%, 1 disruption events. Predicted disruption probability next month 0.08; combined risk index 0.03 (low); components supplier 0.08, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-027",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-027"
+    },
+    "text": "Supplier SUP-027 Kestrel Logistics supplies Fishing from Turkey (Middle East), tier 2, capacity 7618 units per month, promised lead time 10 days, cost index 0.94 (1.00 = market average), 11.5 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 64.0%, defect rate 0.59%, average lead time 12.2 days (std 2.2), fill rate 58.9%, capacity utilisation 11%, 1 disruption events. Predicted disruption probability next month 0.63; combined risk index 0.25 (medium); components supplier 0.63, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-028",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-028"
+    },
+    "text": "Supplier SUP-028 Blue Harbor Logistics supplies Water Sports from Morocco (Middle East), tier 1, capacity 7926 units per month, promised lead time 35 days, cost index 1.22 (1.00 = market average), 3.1 years active, certifications: ISO9001. Latest month 2018-01-01: on-time rate 71.4%, defect rate 2.15%, average lead time 36.6 days (std 2.2), fill rate 64.0%, capacity utilisation 11%, 0 disruption events. Predicted disruption probability next month 0.41; combined risk index 0.16 (low); components supplier 0.41, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-029",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-029"
+    },
+    "text": "Supplier SUP-029 Ironline Logistics supplies Camping & Hiking from Germany (Europe), tier 1, capacity 2084 units per month, promised lead time 10 days, cost index 1.05 (1.00 = market average), 5.1 years active, certifications: ISO9001;ISO14001. Latest month 2018-01-01: on-time rate 89.3%, defect rate 0.80%, average lead time 7.9 days (std 1.8), fill rate 82.3%, capacity utilisation 29%, 0 disruption events. Predicted disruption probability next month 0.07; combined risk index 0.03 (low); components supplier 0.07, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-030",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-030"
+    },
+    "text": "Supplier SUP-030 Sunfield Logistics supplies Electronics from Egypt (Middle East), tier 1, capacity 1071 units per month, promised lead time 28 days, cost index 1.12 (1.00 = market average), 9.0 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 83.9%, defect rate 2.96%, average lead time 30.6 days (std 2.4), fill rate 84.7%, capacity utilisation 62%, 0 disruption events. Predicted disruption probability next month 0.37; combined risk index 0.15 (low); components supplier 0.37, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-031",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-031"
+    },
+    "text": "Supplier SUP-031 Delta Logistics supplies Cleats from Brazil (South America), tier 2, capacity 7987 units per month, promised lead time 35 days, cost index 1.19 (1.00 = market average), 2.7 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 74.9%, defect rate 1.00%, average lead time 37.4 days (std 2.6), fill rate 72.2%, capacity utilisation 16%, 0 disruption events. Predicted disruption probability next month 0.34; combined risk index 0.13 (low); components supplier 0.34, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-032",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-032"
+    },
+    "text": "Supplier SUP-032 Nova Logistics supplies Women's Apparel from India (South Asia), tier 1, capacity 7651 units per month, promised lead time 14 days, cost index 1.05 (1.00 = market average), 20.3 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 96.1%, defect rate 0.41%, average lead time 13.4 days (std 1.1), fill rate 89.6%, capacity utilisation 19%, 0 disruption events. Predicted disruption probability next month 0.07; combined risk index 0.03 (low); components supplier 0.07, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-033",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-033"
+    },
+    "text": "Supplier SUP-033 Cedar Logistics supplies Indoor/Outdoor Games from United States (North America), tier 2, capacity 6104 units per month, promised lead time 35 days, cost index 1.18 (1.00 = market average), 10.5 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 68.8%, defect rate 2.48%, average lead time 38.5 days (std 2.2), fill rate 63.6%, capacity utilisation 15%, 1 disruption events. Predicted disruption probability next month 0.46; combined risk index 0.19 (low); components supplier 0.46, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-034",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-034"
+    },
+    "text": "Supplier SUP-034 Granite Logistics supplies Cardio Equipment from Vietnam (Southeast Asia), tier 2, capacity 3058 units per month, promised lead time 21 days, cost index 0.82 (1.00 = market average), 9.2 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 57.8%, defect rate 2.38%, average lead time 23.8 days (std 2.0), fill rate 59.4%, capacity utilisation 30%, 0 disruption events. Predicted disruption probability next month 0.65; combined risk index 0.26 (medium); components supplier 0.65, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-035",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-035"
+    },
+    "text": "Supplier SUP-035 Falcon Logistics supplies Shop By Sport from Vietnam (Southeast Asia), tier 2, capacity 6454 units per month, promised lead time 18 days, cost index 1.14 (1.00 = market average), 21.4 years active, certifications: none. Latest month 2018-01-01: on-time rate 75.9%, defect rate 1.58%, average lead time 20.3 days (std 3.0), fill rate 77.4%, capacity utilisation 13%, 0 disruption events. Predicted disruption probability next month 0.55; combined risk index 0.22 (medium); components supplier 0.55, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-036",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-036"
+    },
+    "text": "Supplier SUP-036 Silverline Logistics supplies Men's Footwear from Vietnam (Southeast Asia), tier 1, capacity 7415 units per month, promised lead time 21 days, cost index 0.86 (1.00 = market average), 21.7 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 76.5%, defect rate 0.41%, average lead time 21.0 days (std 2.0), fill rate 75.8%, capacity utilisation 22%, 0 disruption events. Predicted disruption probability next month 0.32; combined risk index 0.13 (low); components supplier 0.32, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-037",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-037"
+    },
+    "text": "Supplier SUP-037 Prime Logistics supplies Fishing from Morocco (Middle East), tier 2, capacity 5876 units per month, promised lead time 35 days, cost index 0.99 (1.00 = market average), 20.3 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 63.9%, defect rate 1.68%, average lead time 39.0 days (std 3.3), fill rate 62.6%, capacity utilisation 11%, 1 disruption events. Predicted disruption probability next month 0.66; combined risk index 0.27 (medium); components supplier 0.66, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-038",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-038"
+    },
+    "text": "Supplier SUP-038 Horizon Logistics supplies Water Sports from Italy (Europe), tier 2, capacity 7239 units per month, promised lead time 21 days, cost index 0.92 (1.00 = market average), 5.5 years active, certifications: none. Latest month 2018-01-01: on-time rate 58.3%, defect rate 1.94%, average lead time 24.9 days (std 2.4), fill rate 52.3%, capacity utilisation 18%, 0 disruption events. Predicted disruption probability next month 0.70; combined risk index 0.28 (medium); components supplier 0.70, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-039",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-039"
+    },
+    "text": "Supplier SUP-039 Tessera Logistics supplies Camping & Hiking from China (East Asia), tier 3, capacity 5536 units per month, promised lead time 14 days, cost index 1.19 (1.00 = market average), 23.4 years active, certifications: none. Latest month 2018-01-01: on-time rate 54.4%, defect rate 3.86%, average lead time 16.8 days (std 3.2), fill rate 55.4%, capacity utilisation 10%, 1 disruption events. Predicted disruption probability next month 0.84; combined risk index 0.34 (medium); components supplier 0.84, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-040",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-040"
+    },
+    "text": "Supplier SUP-040 Cobalt Logistics supplies Electronics from Poland (Europe), tier 2, capacity 1848 units per month, promised lead time 28 days, cost index 1.10 (1.00 = market average), 22.6 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 68.2%, defect rate 2.56%, average lead time 29.7 days (std 2.0), fill rate 64.8%, capacity utilisation 49%, 0 disruption events. Predicted disruption probability next month 0.55; combined risk index 0.22 (medium); components supplier 0.55, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-041",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-041"
+    },
+    "text": "Supplier SUP-041 Apex Manufacturing supplies Cleats from United States (North America), tier 2, capacity 3091 units per month, promised lead time 21 days, cost index 1.12 (1.00 = market average), 10.5 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 72.4%, defect rate 3.13%, average lead time 23.8 days (std 3.2), fill rate 71.8%, capacity utilisation 23%, 2 disruption events. Predicted disruption probability next month 0.74; combined risk index 0.30 (medium); components supplier 0.74, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-042",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-042"
+    },
+    "text": "Supplier SUP-042 Meridian Manufacturing supplies Women's Apparel from Vietnam (Southeast Asia), tier 3, capacity 5379 units per month, promised lead time 10 days, cost index 1.16 (1.00 = market average), 23.9 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 52.5%, defect rate 3.06%, average lead time 10.7 days (std 2.6), fill rate 48.4%, capacity utilisation 10%, 1 disruption events. Predicted disruption probability next month 0.59; combined risk index 0.24 (medium); components supplier 0.59, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-043",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-043"
+    },
+    "text": "Supplier SUP-043 Northwind Manufacturing supplies Indoor/Outdoor Games from Turkey (Middle East), tier 3, capacity 7789 units per month, promised lead time 10 days, cost index 1.01 (1.00 = market average), 20.9 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 51.7%, defect rate 1.99%, average lead time 13.3 days (std 3.6), fill rate 47.9%, capacity utilisation 7%, 0 disruption events. Predicted disruption probability next month 0.67; combined risk index 0.27 (medium); components supplier 0.67, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-044",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-044"
+    },
+    "text": "Supplier SUP-044 Vertex Manufacturing supplies Cardio Equipment from Morocco (Middle East), tier 3, capacity 4614 units per month, promised lead time 18 days, cost index 0.83 (1.00 = market average), 22.2 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 66.0%, defect rate 2.51%, average lead time 20.4 days (std 4.4), fill rate 62.4%, capacity utilisation 14%, 1 disruption events. Predicted disruption probability next month 0.76; combined risk index 0.30 (medium); components supplier 0.76, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-045",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-045"
+    },
+    "text": "Supplier SUP-045 Atlas Manufacturing supplies Shop By Sport from Poland (Europe), tier 1, capacity 7678 units per month, promised lead time 28 days, cost index 1.09 (1.00 = market average), 2.2 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 96.3%, defect rate 1.56%, average lead time 31.2 days (std 1.5), fill rate 95.1%, capacity utilisation 16%, 0 disruption events. Predicted disruption probability next month 0.14; combined risk index 0.06 (low); components supplier 0.14, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-046",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-046"
+    },
+    "text": "Supplier SUP-046 Orion Manufacturing supplies Men's Footwear from Italy (Europe), tier 1, capacity 2058 units per month, promised lead time 10 days, cost index 0.97 (1.00 = market average), 2.7 years active, certifications: ISO9001. Latest month 2018-01-01: on-time rate 76.8%, defect rate 1.05%, average lead time 11.7 days (std 2.3), fill rate 73.6%, capacity utilisation 45%, 0 disruption events. Predicted disruption probability next month 0.15; combined risk index 0.06 (low); components supplier 0.15, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-047",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-047"
+    },
+    "text": "Supplier SUP-047 Kestrel Manufacturing supplies Fishing from Morocco (Middle East), tier 2, capacity 7392 units per month, promised lead time 10 days, cost index 0.97 (1.00 = market average), 17.9 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 74.0%, defect rate 0.53%, average lead time 9.1 days (std 2.2), fill rate 72.9%, capacity utilisation 12%, 0 disruption events. Predicted disruption probability next month 0.41; combined risk index 0.17 (low); components supplier 0.41, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-048",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-048"
+    },
+    "text": "Supplier SUP-048 Blue Harbor Manufacturing supplies Water Sports from Italy (Europe), tier 2, capacity 1225 units per month, promised lead time 10 days, cost index 1.01 (1.00 = market average), 5.1 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 65.9%, defect rate 1.26%, average lead time 10.6 days (std 2.1), fill rate 63.5%, capacity utilisation 111%, 0 disruption events. Predicted disruption probability next month 0.58; combined risk index 0.23 (medium); components supplier 0.58, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-049",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-049"
+    },
+    "text": "Supplier SUP-049 Ironline Manufacturing supplies Camping & Hiking from China (East Asia), tier 3, capacity 2463 units per month, promised lead time 10 days, cost index 1.05 (1.00 = market average), 2.5 years active, certifications: none. Latest month 2018-01-01: on-time rate 61.8%, defect rate 3.46%, average lead time 11.3 days (std 4.0), fill rate 53.6%, capacity utilisation 42%, 1 disruption events. Predicted disruption probability next month 0.86; combined risk index 0.34 (medium); components supplier 0.86, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-050",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-050"
+    },
+    "text": "Supplier SUP-050 Sunfield Manufacturing supplies Electronics from Italy (Europe), tier 1, capacity 6647 units per month, promised lead time 21 days, cost index 0.92 (1.00 = market average), 16.5 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 85.5%, defect rate 0.82%, average lead time 21.9 days (std 2.0), fill rate 86.2%, capacity utilisation 23%, 0 disruption events. Predicted disruption probability next month 0.37; combined risk index 0.15 (low); components supplier 0.37, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-051",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-051"
+    },
+    "text": "Supplier SUP-051 Delta Manufacturing supplies Cleats from Italy (Europe), tier 1, capacity 2075 units per month, promised lead time 18 days, cost index 0.96 (1.00 = market average), 5.0 years active, certifications: ISO14001. Latest month 2018-01-01: on-time rate 94.3%, defect rate 1.27%, average lead time 15.7 days (std 1.8), fill rate 96.3%, capacity utilisation 64%, 0 disruption events. Predicted disruption probability next month 0.25; combined risk index 0.10 (low); components supplier 0.25, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-052",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-052"
+    },
+    "text": "Supplier SUP-052 Nova Manufacturing supplies Women's Apparel from Brazil (South America), tier 1, capacity 4172 units per month, promised lead time 21 days, cost index 1.13 (1.00 = market average), 15.9 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 82.2%, defect rate 0.05%, average lead time 22.9 days (std 1.1), fill rate 81.6%, capacity utilisation 19%, 0 disruption events. Predicted disruption probability next month 0.05; combined risk index 0.02 (low); components supplier 0.05, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-053",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-053"
+    },
+    "text": "Supplier SUP-053 Cedar Manufacturing supplies Indoor/Outdoor Games from Morocco (Middle East), tier 1, capacity 4235 units per month, promised lead time 14 days, cost index 0.94 (1.00 = market average), 12.6 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 82.3%, defect rate 0.89%, average lead time 15.2 days (std 2.0), fill rate 77.7%, capacity utilisation 16%, 1 disruption events. Predicted disruption probability next month 0.25; combined risk index 0.10 (low); components supplier 0.25, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-054",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-054"
+    },
+    "text": "Supplier SUP-054 Granite Manufacturing supplies Cardio Equipment from India (South Asia), tier 1, capacity 5536 units per month, promised lead time 14 days, cost index 1.07 (1.00 = market average), 14.4 years active, certifications: ISO9001;ISO45001. Latest month 2018-01-01: on-time rate 76.5%, defect rate 0.67%, average lead time 13.8 days (std 1.6), fill rate 70.8%, capacity utilisation 14%, 0 disruption events. Predicted disruption probability next month 0.14; combined risk index 0.06 (low); components supplier 0.14, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-055",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-055"
+    },
+    "text": "Supplier SUP-055 Falcon Manufacturing supplies Shop By Sport from Egypt (Middle East), tier 2, capacity 5970 units per month, promised lead time 35 days, cost index 1.07 (1.00 = market average), 13.7 years active, certifications: none. Latest month 2018-01-01: on-time rate 79.8%, defect rate 1.94%, average lead time 38.2 days (std 1.4), fill rate 75.8%, capacity utilisation 9%, 0 disruption events. Predicted disruption probability next month 0.38; combined risk index 0.15 (low); components supplier 0.38, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-056",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-056"
+    },
+    "text": "Supplier SUP-056 Silverline Manufacturing supplies Men's Footwear from Vietnam (Southeast Asia), tier 3, capacity 3447 units per month, promised lead time 28 days, cost index 1.13 (1.00 = market average), 8.1 years active, certifications: ISO9001. Latest month 2018-01-01: on-time rate 47.8%, defect rate 1.85%, average lead time 34.8 days (std 2.9), fill rate 41.5%, capacity utilisation 15%, 1 disruption events. Predicted disruption probability next month 0.63; combined risk index 0.25 (medium); components supplier 0.63, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-057",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-057"
+    },
+    "text": "Supplier SUP-057 Prime Manufacturing supplies Fishing from Italy (Europe), tier 1, capacity 2301 units per month, promised lead time 18 days, cost index 0.82 (1.00 = market average), 5.1 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 78.7%, defect rate 1.07%, average lead time 20.2 days (std 1.5), fill rate 78.0%, capacity utilisation 38%, 0 disruption events. Predicted disruption probability next month 0.15; combined risk index 0.06 (low); components supplier 0.15, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-058",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-058"
+    },
+    "text": "Supplier SUP-058 Horizon Manufacturing supplies Water Sports from Brazil (South America), tier 1, capacity 1869 units per month, promised lead time 28 days, cost index 0.81 (1.00 = market average), 16.6 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 94.5%, defect rate 1.29%, average lead time 28.7 days (std 2.1), fill rate 88.2%, capacity utilisation 68%, 0 disruption events. Predicted disruption probability next month 0.17; combined risk index 0.07 (low); components supplier 0.17, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-059",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-059"
+    },
+    "text": "Supplier SUP-059 Tessera Manufacturing supplies Camping & Hiking from Brazil (South America), tier 1, capacity 2593 units per month, promised lead time 35 days, cost index 1.20 (1.00 = market average), 21.2 years active, certifications: none. Latest month 2018-01-01: on-time rate 76.3%, defect rate 2.54%, average lead time 37.1 days (std 1.6), fill rate 71.3%, capacity utilisation 41%, 0 disruption events. Predicted disruption probability next month 0.28; combined risk index 0.11 (low); components supplier 0.28, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "supplier/SUP-060",
+    "type": "supplier",
+    "ref": {
+      "table": "suppliers",
+      "key": "SUP-060"
+    },
+    "text": "Supplier SUP-060 Cobalt Manufacturing supplies Electronics from United States (North America), tier 2, capacity 2046 units per month, promised lead time 18 days, cost index 1.03 (1.00 = market average), 5.0 years active, certifications: ISO9001;IATF16949. Latest month 2018-01-01: on-time rate 73.3%, defect rate 2.68%, average lead time 18.5 days (std 2.8), fill rate 72.9%, capacity utilisation 31%, 0 disruption events. Predicted disruption probability next month 0.66; combined risk index 0.26 (medium); components supplier 0.66, shipment 0.00, inventory 0.00. Data source: the supplier performance panel is synthetic and labelled."
+  },
+  {
+    "id": "product/191",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "191"
+    },
+    "text": "Product 191 Nike Men's Free 5.0+ Running Shoe (Cardio Equipment): on hand 338 units, in transit 0, supplier lead time 7 days. Forecast demand over the lead time 244 units, stockout probability 0.3%, weeks of cover 1.4, recommended reorder 151 units at unit cost 61.99. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/365",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "365"
+    },
+    "text": "Product 365 Perfect Fitness Perfect Rip Deck (Cleats): on hand 597 units, in transit 2042, supplier lead time 7 days. Forecast demand over the lead time 482 units, stockout probability 0.0%, weeks of cover 1.2, recommended reorder 0 units at unit cost 37.19. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/502",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "502"
+    },
+    "text": "Product 502 Nike Men's Dri-FIT Victory Golf Polo (Women's Apparel): on hand 2673 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 892 units, stockout probability 0.0%, weeks of cover 6.0, recommended reorder 0 units at unit cost 31.00. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/1014",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "1014"
+    },
+    "text": "Product 1014 O'Brien Men's Neoprene Life Vest (Indoor/Outdoor Games): on hand 1039 units, in transit 811, supplier lead time 14 days. Forecast demand over the lead time 720 units, stockout probability 0.0%, weeks of cover 2.9, recommended reorder 0 units at unit cost 30.99. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/627",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "627"
+    },
+    "text": "Product 627 Under Armour Girls' Toddler Spine Surge Runni (Shop By Sport): on hand 564 units, in transit 1762, supplier lead time 21 days. Forecast demand over the lead time 674 units, stockout probability 0.0%, weeks of cover 2.5, recommended reorder 0 units at unit cost 24.79. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/403",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "403"
+    },
+    "text": "Product 403 Nike Men's CJ Elite 2 TD Football Cleat (Men's Footwear): on hand 177 units, in transit 470, supplier lead time 7 days. Forecast demand over the lead time 154 units, stockout probability 0.0%, weeks of cover 1.1, recommended reorder 0 units at unit cost 80.59. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/1004",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "1004"
+    },
+    "text": "Product 1004 Field & Stream Sportsman 16 Gun Fire Safe (Fishing): on hand 290 units, in transit 364, supplier lead time 21 days. Forecast demand over the lead time 384 units, stockout probability 0.0%, weeks of cover 2.3, recommended reorder 114 units at unit cost 247.99. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/1073",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "1073"
+    },
+    "text": "Product 1073 Pelican Sunstream 100 Kayak (Water Sports): on hand 210 units, in transit 0, supplier lead time 7 days. Forecast demand over the lead time 112 units, stockout probability 0.0%, weeks of cover 1.9, recommended reorder 14 units at unit cost 123.99. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/957",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "957"
+    },
+    "text": "Product 957 Diamondback Women's Serene Classic Comfort Bi (Camping & Hiking): on hand 1274 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 382 units, stockout probability 0.0%, weeks of cover 13.3, recommended reorder 0 units at unit cost 185.99. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/977",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "977"
+    },
+    "text": "Product 977 ENO Atlas Hammock Straps (Hunting & Shooting): on hand 80 units, in transit 0, supplier lead time 21 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 18.59. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/116",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "116"
+    },
+    "text": "Product 116 Nike Men's Comfort 2 Slide (Tennis & Racquet): on hand 48 units, in transit 0, supplier lead time 21 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 27.89. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/565",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "565"
+    },
+    "text": "Product 565 adidas Youth Germany Black/Red Away Match Soc (Girls' Apparel): on hand 30 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 43.40. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/885",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "885"
+    },
+    "text": "Product 885 Team Golf St. Louis Cardinals Putter Grip (Accessories): on hand 94 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 15.49. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/728",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "728"
+    },
+    "text": "Product 728 LIJA Women's Eyelet Sleeveless Golf Polo (Golf Shoes): on hand 38 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 40.30. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/804",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "804"
+    },
+    "text": "Product 804 Glove It Women's Imperial Golf Glove (Golf Balls): on hand 69 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 12.39. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/44",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "44"
+    },
+    "text": "Product 44 adidas Men's F10 Messi TRX FG Soccer Cleat (Baseball & Softball): on hand 17 units, in transit 0, supplier lead time 7 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 37.19. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/926",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "926"
+    },
+    "text": "Product 926 Glove It Imperial Golf Towel (Trade-In): on hand 57 units, in transit 0, supplier lead time 21 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 9.91. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/917",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "917"
+    },
+    "text": "Product 917 Glove It Women's Mod Oval 3-Zip Carry All Gol (Trade-In): on hand 41 units, in transit 0, supplier lead time 21 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 13.63. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/642",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "642"
+    },
+    "text": "Product 642 Columbia Men's PFG Anchor Tough T-Shirt (Shop By Sport): on hand 62 units, in transit 0, supplier lead time 21 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 18.60. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/835",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "835"
+    },
+    "text": "Product 835 Bridgestone e6 Straight Distance NFL Carolina (Electronics): on hand 98 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 19.83. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/276",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "276"
+    },
+    "text": "Product 276 Under Armour Women's Ignite Slide (Electronics): on hand 62 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 19.83. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/906",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "906"
+    },
+    "text": "Product 906 Team Golf Tennessee Volunteers Putter Grip (Accessories): on hand 78 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 15.49. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/823",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "823"
+    },
+    "text": "Product 823 Titleist Pro V1x High Numbers Personalized Go (Electronics): on hand 63 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 32.23. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/564",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "564"
+    },
+    "text": "Product 564 Nike Men's Deutschland Weltmeister Winners Bl (Girls' Apparel): on hand 46 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 18.60. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/172",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "172"
+    },
+    "text": "Product 172 Nike Women's Tempo Shorts (Cardio Equipment): on hand 17 units, in transit 0, supplier lead time 7 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 18.60. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/828",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "828"
+    },
+    "text": "Product 828 Bridgestone e6 Straight Distance NFL San Dieg (Electronics): on hand 60 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 19.83. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/905",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "905"
+    },
+    "text": "Product 905 Team Golf Texas Longhorns Putter Grip (Accessories): on hand 95 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 15.49. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/797",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "797"
+    },
+    "text": "Product 797 Hirzl Women's Soffft Flex Golf Glove (Golf Balls): on hand 48 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 11.15. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/775",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "775"
+    },
+    "text": "Product 775 Clicgear 8.0 Shoe Brush (Golf Gloves): on hand 26 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 6.19. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/793",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "793"
+    },
+    "text": "Product 793 Hirzl Women's Hybrid Golf Glove (Golf Balls): on hand 77 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 9.29. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/703",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "703"
+    },
+    "text": "Product 703 Top Flite Women's 2014 XL Hybrid (Golf Apparel): on hand 61 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 12.39. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/893",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "893"
+    },
+    "text": "Product 893 Team Golf Pittsburgh Steelers Putter Grip (Accessories): on hand 60 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 15.49. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/924",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "924"
+    },
+    "text": "Product 924 Glove It Urban Brick Golf Towel (Trade-In): on hand 43 units, in transit 0, supplier lead time 21 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 9.91. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/135",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "135"
+    },
+    "text": "Product 135 Nike Dri-FIT Crew Sock 6 Pack (Hockey): on hand 35 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 13.64. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/572",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "572"
+    },
+    "text": "Product 572 TYR Boys' Team Digi Jammer (Girls' Apparel): on hand 46 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 24.79. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/886",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "886"
+    },
+    "text": "Product 886 Team Golf San Francisco Giants Putter Grip (Accessories): on hand 64 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 15.49. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/771",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "771"
+    },
+    "text": "Product 771 Clicgear Rovic Cooler Bag (Golf Gloves): on hand 28 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 24.79. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/792",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "792"
+    },
+    "text": "Product 792 Hirzl Men's Hybrid Golf Glove (Golf Balls): on hand 74 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 9.29. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/818",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "818"
+    },
+    "text": "Product 818 Titleist Pro V1x Golf Balls (Electronics): on hand 65 units, in transit 0, supplier lead time 28 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 29.75. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "product/567",
+    "type": "inventory",
+    "ref": {
+      "table": "inventory_snapshots",
+      "key": "567"
+    },
+    "text": "Product 567 adidas Men's Germany Black Crest Away Tee (Girls' Apparel): on hand 36 units, in transit 0, supplier lead time 14 days. Forecast demand over the lead time 0 units, stockout probability 0.0%, weeks of cover 99.0, recommended reorder 0 units at unit cost 15.50. Inventory levels are simulated on top of real demand and labelled synthetic."
+  },
+  {
+    "id": "model/anomaly_detection",
+    "type": "model_card",
+    "ref": {
+      "table": "model_reports",
+      "key": "anomaly_detection.json"
+    },
+    "text": "Model card: anomaly detection. isolation_forest precision@K 0.0367 vs 0.02 random; local_outlier_factor precision@K 0.1408 vs 0.02 random; robust_zscore precision@K 0.2694 vs 0.02 random. Evaluated on a controlled injected scenario because no ground-truth labels exist. Flags are records for review, never fraud."
+  },
+  {
+    "id": "model/demand_forecast",
+    "type": "model_card",
+    "ref": {
+      "table": "model_reports",
+      "key": "demand_forecast.json"
+    },
+    "text": "Model card: demand forecasting. Best model moving_average_4w. Out-of-sample on the final 12 weeks per product. moving_average_4w mean MAE 5.25625 pooled WAPE 0.3124; naive_last_value mean MAE 6.1354 pooled WAPE 0.3646; arima_111 mean MAE 7.243399999999999 pooled WAPE 0.4305; exponential_smoothing mean MAE 9.16225 pooled WAPE 0.5445; gradient_boosting_recursive mean MAE 9.76585 pooled WAPE 0.5804; seasonal_naive mean MAE 12.6854 pooled WAPE 0.7539. Simple moving average beats ARIMA and gradient boosting on these noisy weekly series."
+  },
+  {
+    "id": "model/shipment_delay",
+    "type": "model_card",
+    "ref": {
+      "table": "model_reports",
+      "key": "shipment_delay.json"
+    },
+    "text": "Model card: shipment delay classifier. Task shipment_delay_prediction. Best model logistic_regression. Test PR-AUC 0.8361, ROC-AUC 0.7445, precision 0.9549, recall 0.3192 at a threshold flagging the riskiest 20% of shipments. Trained on real DataCo data with a chronological split, calibration on validation. Limitation: late delivery in this dataset is dominated by shipping mode; the shipping-mode-only baseline scores PR-AUC 0.7865."
+  },
+  {
+    "id": "model/supplier_risk",
+    "type": "model_card",
+    "ref": {
+      "table": "model_reports",
+      "key": "supplier_risk.json"
+    },
+    "text": "Model card: supplier disruption risk. Best model logistic_regression. ROC-AUC 0.7484, PR-AUC 0.4255 against a base rate of 0.2119. Trained on a synthetic supplier panel because the public dataset has no supplier id; the generator includes an unobservable fragility term, so metrics are not perfect by design."
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "q": "Which suppliers are highest risk?",
+    "intent": "top_risk_suppliers",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "Highest-risk suppliers right now:\n1. SUP-020 Cobalt Components (Electronics, Turkey) - risk index 0.60 (critical), predicted disruption probability 0.97.\n2. SUP-049 Ironline Manufacturing (Camping & Hiking, China) - risk index 0.54 (high), predicted disruption probability 0.86.\n3. SUP-001 Apex Components (Cleats, India) - risk index 0.54 (high), predicted disruption probability 0.85.\n4. SUP-039 Te"
+  },
+  {
+    "q": "Which shipments are likely to be late?",
+    "intent": "delayed_shipments",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "1609 of 8288 shipments in the last 120 days (19.4%) are predicted late. Mean delay probability by shipping mode: First Class 1.00, Same Day 0.47, Second Class 0.81, Standard Class 0.40. Highest-risk shipments:\n174100 - Computers / Europe / First Class: delay probability 1.00\n174101 - Computers / Europe / First Class: delay probability 1.00\n174166 - Computers / Europe / First Class: delay probabili"
+  },
+  {
+    "q": "What is the stockout risk next month?",
+    "intent": "stockout_risk",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "Inventory risk from the demand forecast:\nNike Men's Free 5.0+ Running Shoe (Cardio Equipment): stockout probability 0.3%, 1.4 weeks of cover, reorder 151 units\nPerfect Fitness Perfect Rip Deck (Cleats): stockout probability 0.0%, 1.2 weeks of cover, reorder 0 units\nNike Men's Dri-FIT Victory Golf Polo (Women's Apparel): stockout probability 0.0%, 6.0 weeks of cover, reorder 0 units\nO'Brien Men's N"
+  },
+  {
+    "q": "Why did SUP-020 risk increase?",
+    "intent": "explain_supplier_risk",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "Supplier SUP-020 has a combined risk index of 0.596 (critical). Over the last 6 months the on-time rate moved 0.0503, the defect rate 0.0175, lead-time volatility -1.19 and the price index -0.0107. Component scores: supplier 0.9704, shipment 0.5938, inventory 0.0. The supplier component is a calibrated disruption probability; the others are aggregated model signals for its category."
+  },
+  {
+    "q": "What is the best alternative supplier for product 365?",
+    "intent": "alternatives",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "For Perfect Fitness Perfect Rip Deck (Cleats) with demand 2392 units, the allocation scenarios are:\nlowest_cost: 2 supplier(s), cost index 0.8472, expected risk 0.6961, lead time 30.5 days\nlowest_risk: 2 supplier(s), cost index 0.932, expected risk 0.2742, lead time 18.0 days\nfastest_delivery: 2 supplier(s), cost index 0.92, expected risk 0.2843, lead time 18.0 days\nbalanced: 2 supplier(s), cost i"
+  },
+  {
+    "q": "What should procurement do next?",
+    "intent": "actions",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "Start with SUP-020 Cobalt Components (risk index 0.60) - dual-source its next order. Reorder 151 units of Nike Men's Free 5.0+ Running Shoe (stockout probability 0.3%). Critical suppliers: sourcing review within 5 business days; high within 15."
+  },
+  {
+    "q": "Give me an overview of the supply chain",
+    "intent": "overview",
+    "llm_used": false,
+    "grounding": "template",
+    "answer": "The platform currently covers 180519 shipment records and 65752 orders, with a 54.8% late rate. Open alerts: critical 1, high 68, medium 28. Highest-risk supplier: SUP-020 (0.60)."
+  }
+]

@@ -1,0 +1,61 @@
+supplier_id,name,country,region,category,tier,capacity_units_month,unit_cost_index,lead_time_days_promised,quality_certifications,years_active,is_synthetic
+SUP-001,Apex Components,India,South Asia,Cleats,3,7169,0.844,28.0,ISO9001;ISO45001,20.0,True
+SUP-002,Meridian Components,Malaysia,Southeast Asia,Women's Apparel,1,4548,1.056,18.0,ISO9001;ISO14001,14.5,True
+SUP-003,Northwind Components,Malaysia,Southeast Asia,Indoor/Outdoor Games,1,7603,0.981,28.0,ISO9001;ISO45001,6.1,True
+SUP-004,Vertex Components,Italy,Europe,Cardio Equipment,1,1254,1.074,28.0,ISO9001;ISO14001,4.6,True
+SUP-005,Atlas Components,Turkey,Middle East,Shop By Sport,2,2737,1.028,35.0,ISO9001;IATF16949,8.3,True
+SUP-006,Orion Components,United States,North America,Men's Footwear,2,2031,0.825,14.0,ISO9001;ISO45001,12.3,True
+SUP-007,Kestrel Components,China,East Asia,Fishing,2,2032,0.96,21.0,,14.5,True
+SUP-008,Blue Harbor Components,Poland,Europe,Water Sports,3,3361,0.847,10.0,ISO9001;ISO14001,2.9,True
+SUP-009,Ironline Components,Morocco,Middle East,Camping & Hiking,2,3278,0.963,18.0,ISO9001;ISO45001,5.4,True
+SUP-010,Sunfield Components,India,South Asia,Electronics,2,1629,1.058,18.0,ISO9001;ISO45001,12.0,True
+SUP-011,Delta Components,Vietnam,Southeast Asia,Cleats,1,3342,0.88,18.0,ISO14001,17.9,True
+SUP-012,Nova Components,Poland,Europe,Women's Apparel,1,8750,0.886,18.0,ISO14001,12.2,True
+SUP-013,Cedar Components,Brazil,South America,Indoor/Outdoor Games,1,3378,0.936,21.0,ISO9001;IATF16949,16.2,True
+SUP-014,Granite Components,India,South Asia,Cardio Equipment,3,6163,1.1,21.0,ISO9001,3.9,True
+SUP-015,Falcon Components,Poland,Europe,Shop By Sport,1,2281,0.973,10.0,ISO14001,12.8,True
+SUP-016,Silverline Components,China,East Asia,Men's Footwear,1,1570,0.75,28.0,ISO9001;ISO14001,9.3,True
+SUP-017,Prime Components,Malaysia,Southeast Asia,Fishing,2,4455,0.876,14.0,ISO9001,17.3,True
+SUP-018,Horizon Components,Brazil,South America,Water Sports,1,6788,0.884,10.0,,10.2,True
+SUP-019,Tessera Components,Italy,Europe,Camping & Hiking,3,7446,0.995,35.0,ISO14001,5.4,True
+SUP-020,Cobalt Components,Turkey,Middle East,Electronics,3,4424,0.986,10.0,,8.9,True
+SUP-021,Apex Logistics,Germany,Europe,Cleats,2,6259,0.853,35.0,ISO9001;ISO14001,4.4,True
+SUP-022,Meridian Logistics,Malaysia,Southeast Asia,Women's Apparel,1,2141,1.077,14.0,ISO14001,13.3,True
+SUP-023,Northwind Logistics,Morocco,Middle East,Indoor/Outdoor Games,2,1012,0.994,35.0,ISO9001;ISO45001,15.2,True
+SUP-024,Vertex Logistics,Malaysia,Southeast Asia,Cardio Equipment,1,7413,1.059,10.0,ISO9001;IATF16949,8.6,True
+SUP-025,Atlas Logistics,Egypt,Middle East,Shop By Sport,1,6269,1.029,10.0,,4.0,True
+SUP-026,Orion Logistics,Brazil,South America,Men's Footwear,1,4294,0.824,21.0,ISO9001;ISO45001,1.9,True
+SUP-027,Kestrel Logistics,Turkey,Middle East,Fishing,2,7618,0.936,10.0,ISO9001;IATF16949,11.5,True
+SUP-028,Blue Harbor Logistics,Morocco,Middle East,Water Sports,1,7926,1.22,35.0,ISO9001,3.1,True
+SUP-029,Ironline Logistics,Germany,Europe,Camping & Hiking,1,2084,1.052,10.0,ISO9001;ISO14001,5.1,True
+SUP-030,Sunfield Logistics,Egypt,Middle East,Electronics,1,1071,1.122,28.0,ISO9001;IATF16949,9.0,True
+SUP-031,Delta Logistics,Brazil,South America,Cleats,2,7987,1.189,35.0,ISO9001;IATF16949,2.7,True
+SUP-032,Nova Logistics,India,South Asia,Women's Apparel,1,7651,1.055,14.0,ISO14001,20.3,True
+SUP-033,Cedar Logistics,United States,North America,Indoor/Outdoor Games,2,6104,1.177,35.0,ISO9001;IATF16949,10.5,True
+SUP-034,Granite Logistics,Vietnam,Southeast Asia,Cardio Equipment,2,3058,0.816,21.0,ISO9001;IATF16949,9.2,True
+SUP-035,Falcon Logistics,Vietnam,Southeast Asia,Shop By Sport,2,6454,1.141,18.0,,21.4,True
+SUP-036,Silverline Logistics,Vietnam,Southeast Asia,Men's Footwear,1,7415,0.859,21.0,ISO9001;ISO45001,21.7,True
+SUP-037,Prime Logistics,Morocco,Middle East,Fishing,2,5876,0.992,35.0,ISO14001,20.3,True
+SUP-038,Horizon Logistics,Italy,Europe,Water Sports,2,7239,0.919,21.0,,5.5,True
+SUP-039,Tessera Logistics,China,East Asia,Camping & Hiking,3,5536,1.194,14.0,,23.4,True
+SUP-040,Cobalt Logistics,Poland,Europe,Electronics,2,1848,1.098,28.0,ISO9001;IATF16949,22.6,True
+SUP-041,Apex Manufacturing,United States,North America,Cleats,2,3091,1.12,21.0,ISO9001;IATF16949,10.5,True
+SUP-042,Meridian Manufacturing,Vietnam,Southeast Asia,Women's Apparel,3,5379,1.159,10.0,ISO9001;ISO45001,23.9,True
+SUP-043,Northwind Manufacturing,Turkey,Middle East,Indoor/Outdoor Games,3,7789,1.013,10.0,ISO9001;IATF16949,20.9,True
+SUP-044,Vertex Manufacturing,Morocco,Middle East,Cardio Equipment,3,4614,0.83,18.0,ISO14001,22.2,True
+SUP-045,Atlas Manufacturing,Poland,Europe,Shop By Sport,1,7678,1.091,28.0,ISO14001,2.2,True
+SUP-046,Orion Manufacturing,Italy,Europe,Men's Footwear,1,2058,0.968,10.0,ISO9001,2.7,True
+SUP-047,Kestrel Manufacturing,Morocco,Middle East,Fishing,2,7392,0.966,10.0,ISO9001;ISO45001,17.9,True
+SUP-048,Blue Harbor Manufacturing,Italy,Europe,Water Sports,2,1225,1.011,10.0,ISO14001,5.1,True
+SUP-049,Ironline Manufacturing,China,East Asia,Camping & Hiking,3,2463,1.047,10.0,,2.5,True
+SUP-050,Sunfield Manufacturing,Italy,Europe,Electronics,1,6647,0.921,21.0,ISO9001;ISO45001,16.5,True
+SUP-051,Delta Manufacturing,Italy,Europe,Cleats,1,2075,0.96,18.0,ISO14001,5.0,True
+SUP-052,Nova Manufacturing,Brazil,South America,Women's Apparel,1,4172,1.129,21.0,ISO9001;IATF16949,15.9,True
+SUP-053,Cedar Manufacturing,Morocco,Middle East,Indoor/Outdoor Games,1,4235,0.945,14.0,ISO9001;IATF16949,12.6,True
+SUP-054,Granite Manufacturing,India,South Asia,Cardio Equipment,1,5536,1.074,14.0,ISO9001;ISO45001,14.4,True
+SUP-055,Falcon Manufacturing,Egypt,Middle East,Shop By Sport,2,5970,1.07,35.0,,13.7,True
+SUP-056,Silverline Manufacturing,Vietnam,Southeast Asia,Men's Footwear,3,3447,1.13,28.0,ISO9001,8.1,True
+SUP-057,Prime Manufacturing,Italy,Europe,Fishing,1,2301,0.821,18.0,ISO9001;IATF16949,5.1,True
+SUP-058,Horizon Manufacturing,Brazil,South America,Water Sports,1,1869,0.813,28.0,ISO9001;IATF16949,16.6,True
+SUP-059,Tessera Manufacturing,Brazil,South America,Camping & Hiking,1,2593,1.195,35.0,,21.2,True
+SUP-060,Cobalt Manufacturing,United States,North America,Electronics,2,2046,1.031,18.0,ISO9001;IATF16949,5.0,True

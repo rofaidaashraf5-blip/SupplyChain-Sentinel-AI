@@ -1,0 +1,20 @@
+# data: raw download and generated database are not committed
+data/raw/*.csv
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/processed/*.parquet
+
+# artifacts are committed (small) but keep local caches out
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.log
+.DS_Store
+notebooks/.ipynb_checkpoints/
+
+# large candidate pipelines are regenerable; the deployed artifacts are committed
+models/shipment_delay_random_forest.joblib
+models/supplier_risk_random_forest.joblib

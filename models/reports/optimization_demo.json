@@ -1,0 +1,347 @@
+[
+  {
+    "product": "Perfect Fitness Perfect Rip Deck",
+    "category": "Cleats",
+    "demand": 2392,
+    "scenarios": [
+      {
+        "scenario": "lowest_cost",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.8472,
+        "expected_risk": 0.6961,
+        "expected_lead_time": 30.5,
+        "hhi": 0.5448
+      },
+      {
+        "scenario": "lowest_risk",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.932,
+        "expected_risk": 0.2742,
+        "expected_lead_time": 18.0,
+        "hhi": 0.5448
+      },
+      {
+        "scenario": "fastest_delivery",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.92,
+        "expected_risk": 0.2843,
+        "expected_lead_time": 18.0,
+        "hhi": 0.8442
+      },
+      {
+        "scenario": "balanced",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.908,
+        "expected_risk": 0.2944,
+        "expected_lead_time": 18.0,
+        "hhi": 0.5448
+      }
+    ],
+    "balanced_allocation": [
+      {
+        "supplier_id": "SUP-011",
+        "name": "Delta Components",
+        "country": "Vietnam",
+        "units": 1554,
+        "share": 0.6497,
+        "unit_cost_index": 0.88,
+        "lead_time_days": 18.0,
+        "defect_rate": 0.0129,
+        "risk": 0.3179,
+        "capacity": 3342
+      },
+      {
+        "supplier_id": "SUP-051",
+        "name": "Delta Manufacturing",
+        "country": "Italy",
+        "units": 838,
+        "share": 0.3503,
+        "unit_cost_index": 0.96,
+        "lead_time_days": 18.0,
+        "defect_rate": 0.0127,
+        "risk": 0.2507,
+        "capacity": 2075
+      }
+    ]
+  },
+  {
+    "product": "Nike Men's Dri-FIT Victory Golf Polo",
+    "category": "Women's Apparel",
+    "demand": 2061,
+    "scenarios": [
+      {
+        "scenario": "lowest_cost",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9452,
+        "expected_risk": 0.107,
+        "expected_lead_time": 16.6,
+        "hhi": 0.5448
+      },
+      {
+        "scenario": "lowest_risk",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.1031,
+        "expected_risk": 0.058,
+        "expected_lead_time": 18.5,
+        "hhi": 0.5448
+      },
+      {
+        "scenario": "fastest_delivery",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.1226,
+        "expected_risk": 0.4097,
+        "expected_lead_time": 11.4,
+        "hhi": 0.5448
+      },
+      {
+        "scenario": "balanced",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9452,
+        "expected_risk": 0.107,
+        "expected_lead_time": 16.6,
+        "hhi": 0.5448
+      }
+    ],
+    "balanced_allocation": [
+      {
+        "supplier_id": "SUP-012",
+        "name": "Nova Components",
+        "country": "Poland",
+        "units": 1339,
+        "share": 0.6497,
+        "unit_cost_index": 0.886,
+        "lead_time_days": 18.0,
+        "defect_rate": 0.0157,
+        "risk": 0.1291,
+        "capacity": 8750
+      },
+      {
+        "supplier_id": "SUP-032",
+        "name": "Nova Logistics",
+        "country": "India",
+        "units": 722,
+        "share": 0.3503,
+        "unit_cost_index": 1.055,
+        "lead_time_days": 14.0,
+        "defect_rate": 0.0041,
+        "risk": 0.0661,
+        "capacity": 7651
+      }
+    ]
+  },
+  {
+    "product": "O'Brien Men's Neoprene Life Vest",
+    "category": "Indoor/Outdoor Games",
+    "demand": 1894,
+    "scenarios": [
+      {
+        "scenario": "lowest_cost",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9392,
+        "expected_risk": 0.1141,
+        "expected_lead_time": 18.5,
+        "hhi": 0.5449
+      },
+      {
+        "scenario": "lowest_risk",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9392,
+        "expected_risk": 0.1141,
+        "expected_lead_time": 18.5,
+        "hhi": 0.5449
+      },
+      {
+        "scenario": "fastest_delivery",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9892,
+        "expected_risk": 0.5224,
+        "expected_lead_time": 11.4,
+        "hhi": 0.5449
+      },
+      {
+        "scenario": "balanced",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9392,
+        "expected_risk": 0.1141,
+        "expected_lead_time": 18.5,
+        "hhi": 0.5449
+      }
+    ],
+    "balanced_allocation": [
+      {
+        "supplier_id": "SUP-013",
+        "name": "Cedar Components",
+        "country": "Brazil",
+        "units": 1231,
+        "share": 0.6499,
+        "unit_cost_index": 0.936,
+        "lead_time_days": 21.0,
+        "defect_rate": 0.0005,
+        "risk": 0.0392,
+        "capacity": 3378
+      },
+      {
+        "supplier_id": "SUP-053",
+        "name": "Cedar Manufacturing",
+        "country": "Morocco",
+        "units": 663,
+        "share": 0.3501,
+        "unit_cost_index": 0.945,
+        "lead_time_days": 14.0,
+        "defect_rate": 0.0089,
+        "risk": 0.2531,
+        "capacity": 4235
+      }
+    ]
+  },
+  {
+    "product": "Nike Men's Free 5.0+ Running Shoe",
+    "category": "Cardio Equipment",
+    "demand": 1245,
+    "scenarios": [
+      {
+        "scenario": "lowest_cost",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.8209,
+        "expected_risk": 0.6916,
+        "expected_lead_time": 19.9,
+        "hhi": 0.5449
+      },
+      {
+        "scenario": "lowest_risk",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.074,
+        "expected_risk": 0.1788,
+        "expected_lead_time": 18.9,
+        "hhi": 0.5449
+      },
+      {
+        "scenario": "fastest_delivery",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.0643,
+        "expected_risk": 0.2178,
+        "expected_lead_time": 11.4,
+        "hhi": 0.5449
+      },
+      {
+        "scenario": "balanced",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.0643,
+        "expected_risk": 0.2178,
+        "expected_lead_time": 11.4,
+        "hhi": 0.5449
+      }
+    ],
+    "balanced_allocation": [
+      {
+        "supplier_id": "SUP-024",
+        "name": "Vertex Logistics",
+        "country": "Malaysia",
+        "units": 809,
+        "share": 0.6498,
+        "unit_cost_index": 1.059,
+        "lead_time_days": 10.0,
+        "defect_rate": 0.0109,
+        "risk": 0.2601,
+        "capacity": 7413
+      },
+      {
+        "supplier_id": "SUP-054",
+        "name": "Granite Manufacturing",
+        "country": "India",
+        "units": 436,
+        "share": 0.3502,
+        "unit_cost_index": 1.074,
+        "lead_time_days": 14.0,
+        "defect_rate": 0.0067,
+        "risk": 0.1394,
+        "capacity": 5536
+      }
+    ]
+  },
+  {
+    "product": "Under Armour Girls' Toddler Spine Surge Runni",
+    "category": "Shop By Sport",
+    "demand": 1044,
+    "scenarios": [
+      {
+        "scenario": "lowest_cost",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9923,
+        "expected_risk": 0.3173,
+        "expected_lead_time": 18.8,
+        "hhi": 0.5446
+      },
+      {
+        "scenario": "lowest_risk",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.0693,
+        "expected_risk": 0.1482,
+        "expected_lead_time": 21.7,
+        "hhi": 0.5446
+      },
+      {
+        "scenario": "fastest_delivery",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 1.001,
+        "expected_risk": 0.1579,
+        "expected_lead_time": 10.0,
+        "hhi": 0.8434
+      },
+      {
+        "scenario": "balanced",
+        "status": "optimal",
+        "suppliers_used": 2,
+        "total_cost_index": 0.9926,
+        "expected_risk": 0.1583,
+        "expected_lead_time": 10.0,
+        "hhi": 0.5446
+      }
+    ],
+    "balanced_allocation": [
+      {
+        "supplier_id": "SUP-015",
+        "name": "Falcon Components",
+        "country": "Poland",
+        "units": 678,
+        "share": 0.6494,
+        "unit_cost_index": 0.973,
+        "lead_time_days": 10.0,
+        "defect_rate": 0.0084,
+        "risk": 0.1594,
+        "capacity": 2281
+      },
+      {
+        "supplier_id": "SUP-025",
+        "name": "Atlas Logistics",
+        "country": "Egypt",
+        "units": 366,
+        "share": 0.3506,
+        "unit_cost_index": 1.029,
+        "lead_time_days": 10.0,
+        "defect_rate": 0.0105,
+        "risk": 0.1564,
+        "capacity": 6269
+      }
+    ]
+  }
+]

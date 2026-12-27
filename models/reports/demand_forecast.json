@@ -1,0 +1,315 @@
+{
+  "task": "demand_forecasting_and_inventory_risk",
+  "data_source": "DataCo demand aggregated to product-week (real); inventory snapshots are labelled synthetic",
+  "data_is_synthetic": false,
+  "series": {
+    "products": 40,
+    "weeks": 144,
+    "demand_end_used": "2017-09-30",
+    "range": [
+      "2015-01-05",
+      "2017-10-02"
+    ],
+    "horizon_weeks": 12
+  },
+  "aggregate": [
+    {
+      "model": "moving_average_4w",
+      "mean_mae": 5.25625,
+      "mean_rmse": 6.908175,
+      "holdout_units": 26923.0,
+      "pooled_wape": 0.3124
+    },
+    {
+      "model": "naive_last_value",
+      "mean_mae": 6.1354,
+      "mean_rmse": 7.8386499999999995,
+      "holdout_units": 26923.0,
+      "pooled_wape": 0.3646
+    },
+    {
+      "model": "arima_111",
+      "mean_mae": 7.243399999999999,
+      "mean_rmse": 8.872924999999999,
+      "holdout_units": 26923.0,
+      "pooled_wape": 0.4305
+    },
+    {
+      "model": "exponential_smoothing",
+      "mean_mae": 9.16225,
+      "mean_rmse": 11.922125,
+      "holdout_units": 26923.0,
+      "pooled_wape": 0.5445
+    },
+    {
+      "model": "gradient_boosting_recursive",
+      "mean_mae": 9.76585,
+      "mean_rmse": 11.8078,
+      "holdout_units": 26923.0,
+      "pooled_wape": 0.5804
+    },
+    {
+      "model": "seasonal_naive",
+      "mean_mae": 12.6854,
+      "mean_rmse": 15.600174999999998,
+      "holdout_units": 26923.0,
+      "pooled_wape": 0.7539
+    }
+  ],
+  "best_model": "moving_average_4w",
+  "per_product_sample": [
+    {
+      "product_card_id": 365,
+      "model": "naive_last_value",
+      "mae": 39.667,
+      "rmse": 61.16,
+      "wape": 0.0804,
+      "holdout_units": 5918.0
+    },
+    {
+      "product_card_id": 365,
+      "model": "seasonal_naive",
+      "mae": 39.833,
+      "rmse": 57.651,
+      "wape": 0.0808,
+      "holdout_units": 5918.0
+    },
+    {
+      "product_card_id": 365,
+      "model": "moving_average_4w",
+      "mae": 42.25,
+      "rmse": 61.942,
+      "wape": 0.0857,
+      "holdout_units": 5918.0
+    },
+    {
+      "product_card_id": 365,
+      "model": "exponential_smoothing",
+      "mae": 42.167,
+      "rmse": 62.254,
+      "wape": 0.0855,
+      "holdout_units": 5918.0
+    },
+    {
+      "product_card_id": 365,
+      "model": "arima_111",
+      "mae": 44.769,
+      "rmse": 63.759,
+      "wape": 0.0908,
+      "holdout_units": 5918.0
+    },
+    {
+      "product_card_id": 365,
+      "model": "gradient_boosting_recursive",
+      "mae": 45.298,
+      "rmse": 65.495,
+      "wape": 0.0919,
+      "holdout_units": 5918.0
+    },
+    {
+      "product_card_id": 502,
+      "model": "naive_last_value",
+      "mae": 28.333,
+      "rmse": 32.805,
+      "wape": 0.0657,
+      "holdout_units": 5172.0
+    },
+    {
+      "product_card_id": 502,
+      "model": "seasonal_naive",
+      "mae": 44.667,
+      "rmse": 57.752,
+      "wape": 0.1036,
+      "holdout_units": 5172.0
+    },
+    {
+      "product_card_id": 502,
+      "model": "moving_average_4w",
+      "mae": 24.333,
+      "rmse": 32.805,
+      "wape": 0.0565,
+      "holdout_units": 5172.0
+    },
+    {
+      "product_card_id": 502,
+      "model": "exponential_smoothing",
+      "mae": 41.25,
+      "rmse": 50.456,
+      "wape": 0.0957,
+      "holdout_units": 5172.0
+    },
+    {
+      "product_card_id": 502,
+      "model": "arima_111",
+      "mae": 24.767,
+      "rmse": 29.743,
+      "wape": 0.0575,
+      "holdout_units": 5172.0
+    },
+    {
+      "product_card_id": 502,
+      "model": "gradient_boosting_recursive",
+      "mae": 26.849,
+      "rmse": 30.653,
+      "wape": 0.0623,
+      "holdout_units": 5172.0
+    },
+    {
+      "product_card_id": 1014,
+      "model": "naive_last_value",
+      "mae": 49.083,
+      "rmse": 63.774,
+      "wape": 0.1317,
+      "holdout_units": 4471.0
+    },
+    {
+      "product_card_id": 1014,
+      "model": "seasonal_naive",
+      "mae": 63.583,
+      "rmse": 77.795,
+      "wape": 0.1707,
+      "holdout_units": 4471.0
+    },
+    {
+      "product_card_id": 1014,
+      "model": "moving_average_4w",
+      "mae": 40.042,
+      "rmse": 49.321,
+      "wape": 0.1075,
+      "holdout_units": 4471.0
+    },
+    {
+      "product_card_id": 1014,
+      "model": "exponential_smoothing",
+      "mae": 54.958,
+      "rmse": 73.069,
+      "wape": 0.1475,
+      "holdout_units": 4471.0
+    },
+    {
+      "product_card_id": 1014,
+      "model": "arima_111",
+      "mae": 41.585,
+      "rmse": 56.731,
+      "wape": 0.1116,
+      "holdout_units": 4471.0
+    },
+    {
+      "product_card_id": 1014,
+      "model": "gradient_boosting_recursive",
+      "mae": 49.77,
+      "rmse": 63.644,
+      "wape": 0.1336,
+      "holdout_units": 4471.0
+    },
+    {
+      "product_card_id": 191,
+      "model": "naive_last_value",
+      "mae": 35.083,
+      "rmse": 40.213,
+      "wape": 0.1381,
+      "holdout_units": 3049.0
+    },
+    {
+      "product_card_id": 191,
+      "model": "seasonal_naive",
+      "mae": 33.667,
+      "rmse": 40.669,
+      "wape": 0.1325,
+      "holdout_units": 3049.0
+    },
+    {
+      "product_card_id": 191,
+      "model": "moving_average_4w",
+      "mae": 27.167,
+      "rmse": 33.599,
+      "wape": 0.1069,
+      "holdout_units": 3049.0
+    },
+    {
+      "product_card_id": 191,
+      "model": "exponential_smoothing",
+      "mae": 36.19,
+      "rmse": 44.014,
+      "wape": 0.1424,
+      "holdout_units": 3049.0
+    },
+    {
+      "product_card_id": 191,
+      "model": "arima_111",
+      "mae": 27.265,
+      "rmse": 33.595,
+      "wape": 0.1073,
+      "holdout_units": 3049.0
+    },
+    {
+      "product_card_id": 191,
+      "model": "gradient_boosting_recursive",
+      "mae": 27.323,
+      "rmse": 33.845,
+      "wape": 0.1075,
+      "holdout_units": 3049.0
+    },
+    {
+      "product_card_id": 627,
+      "model": "naive_last_value",
+      "mae": 31.167,
+      "rmse": 37.687,
+      "wape": 0.1422,
+      "holdout_units": 2630.0
+    },
+    {
+      "product_card_id": 627,
+      "model": "seasonal_naive",
+      "mae": 38.833,
+      "rmse": 46.33,
+      "wape": 0.1772,
+      "holdout_units": 2630.0
+    },
+    {
+      "product_card_id": 627,
+      "model": "moving_average_4w",
+      "mae": 27.75,
+      "rmse": 34.459,
+      "wape": 0.1266,
+      "holdout_units": 2630.0
+    },
+    {
+      "product_card_id": 627,
+      "model": "exponential_smoothing",
+      "mae": 29.458,
+      "rmse": 35.311,
+      "wape": 0.1344,
+      "holdout_units": 2630.0
+    },
+    {
+      "product_card_id": 627,
+      "model": "arima_111",
+      "mae": 27.641,
+      "rmse": 34.138,
+      "wape": 0.1261,
+      "holdout_units": 2630.0
+    },
+    {
+      "product_card_id": 627,
+      "model": "gradient_boosting_recursive",
+      "mae": 27.099,
+      "rmse": 33.827,
+      "wape": 0.1236,
+      "holdout_units": 2630.0
+    }
+  ],
+  "inventory": {
+    "products_scored": 40,
+    "critical_products": 2,
+    "critical_rule": "stockout_probability >= 0.35 OR weeks of cover < lead time weeks",
+    "median_stockout_probability": 0.0
+  },
+  "notes": [
+    "All metrics are out-of-sample on the final 12 weeks of each product series.",
+    "Demand is truncated at 2017-09-30: DataCo order volume collapses afterwards (2.1k units/month vs ~11k before), so those weeks are a degenerate holdout and are excluded.",
+    "Naive/seasonal-naive/moving-average/ETS/ARIMA are per-series; the ML model is pooled across products and run recursively.",
+    "Stockout probability uses a normal approximation on lead-time demand with the model's residual spread.",
+    "WAPE is reported pooled across products; per-product MAE/RMSE are in per_product_sample."
+  ]
+}
