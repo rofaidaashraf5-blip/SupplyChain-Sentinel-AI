@@ -21,7 +21,8 @@ const pages = [
     await page.waitForSelector('.stApp', { timeout: 30000 });
     await new Promise(r => setTimeout(r, 6000));
     const out = '/workspace/SupplyChain-Sentinel-AI/docs/screenshots/' + slug + '.png';
-    await page.screenshot({ path: out, fullPage: true });
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.screenshot({ path: out, fullPage: false });
     console.log('captured', slug);
   }
   await browser.close();
