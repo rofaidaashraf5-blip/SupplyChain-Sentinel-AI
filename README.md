@@ -10,7 +10,14 @@ evaluated models with saved artifacts, a pytest suite, Docker, and documentation
 actual training reports.
 
 ![Executive overview](docs/screenshots/executive-overview.png)
-*Screenshot placeholder - run the dashboard and capture the page (see `docs/USER_GUIDE.md`).*
+*Executive Overview: computed KPIs, the 12-month supplier trend, late rate by shipping mode and the live alert feed.*
+
+| Supplier Intelligence | Decision & Optimization |
+|---|---|
+| ![Supplier intelligence](docs/screenshots/supplier-intelligence.png) | ![Decision and optimization](docs/screenshots/decision-optimization.png) |
+| Risk ranking, drivers and six-month history per supplier | Four allocation scenarios with the cost/risk trade-off |
+
+All eight pages are captured in [`docs/screenshots/`](docs/screenshots).
 
 ## The business problem
 

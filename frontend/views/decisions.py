@@ -70,13 +70,13 @@ def render() -> None:
             st.info("No allocation produced for this scenario.")
     with right:
         section("Trade-off: cost vs risk")
-        fig = px.scatter(table, x="total_cost_index", y="expected_risk", text="scenario",
-                         size="suppliers_used", color="expected_lead_time",
-                         color_continuous_scale=["#1e3a5f", AMBER, RED],
+        fig = px.scatter(table, x="total_cost_index", y="expected_risk", color="scenario",
+                         symbol="scenario", size="suppliers_used", hover_data=["expected_lead_time", "hhi"],
+                         color_discrete_sequence=[AMBER, ACCENT, GREEN, RED],
                          labels={"total_cost_index": "cost index", "expected_risk": "expected risk",
                                  "expected_lead_time": "lead time (days)"})
-        fig.update_traces(textposition="top center")
-        fig.update_layout(title="Cost vs risk by scenario", margin=dict(l=10, r=90, t=40, b=10))
+        fig.update_traces(marker=dict(size=16, line=dict(width=1, color="#0b1622")))
+        fig.update_layout(title="Cost vs risk by scenario", margin=dict(l=10, r=10, t=40, b=10))
         st.plotly_chart(style(fig), width="stretch")
 
     section("Supplier candidates")

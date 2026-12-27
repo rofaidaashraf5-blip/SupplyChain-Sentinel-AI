@@ -45,10 +45,11 @@ make dashboard        # dashboard on :8501
   method; the pipelines accept real data unchanged.
 - **Anomaly flags are for review**, not conclusions.
 
-## Capturing screenshots for the README
+## Screenshots
 
-Run the dashboard, open each page, and save PNGs into `docs/screenshots/` using the names referenced in
-the README (`executive-overview.png`, `supplier-intelligence.png`, ...).
+`docs/screenshots/` holds a PNG of every page, captured from the running dashboard. Regenerate them by
+starting the dashboard on port 8599 and running the capture script (`node shot.js` in the repository
+root, which uses the local Chrome through puppeteer-core).
 
 ## Troubleshooting
 

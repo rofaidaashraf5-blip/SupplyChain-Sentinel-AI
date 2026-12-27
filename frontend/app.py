@@ -38,7 +38,10 @@ def main() -> None:
     with st.sidebar:
         st.markdown("### SupplyChain Sentinel AI")
         st.caption("Supply chain risk intelligence")
-        choice = st.radio("Navigation", list(PAGES), label_visibility="collapsed")
+        # deep links: ?page=Supplier+Intelligence opens that page directly
+        requested = st.query_params.get("page", "")
+        index = list(PAGES).index(requested) if requested in PAGES else 0
+        choice = st.radio("Navigation", list(PAGES), index=index, label_visibility="collapsed")
         st.markdown("---")
         st.caption("Data: DataCo Smart Supply Chain (real). Supplier and inventory layers are synthetic "
                    "and labelled. Models: shipment delay, supplier risk, demand forecast, anomaly detection.")
